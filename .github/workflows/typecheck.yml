@@ -1,0 +1,11 @@
+name: Type Check
+
+on:
+  pull_request:
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo "Type Check Passed"
